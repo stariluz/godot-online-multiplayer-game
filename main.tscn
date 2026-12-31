@@ -1,10 +1,9 @@
 [gd_scene format=3 uid="uid://cs6gjyxqv3881"]
 
 [ext_resource type="Script" uid="uid://djkm43da121vw" path="res://main.gd" id="1_0xm2m"]
-[ext_resource type="PackedScene" uid="uid://dggtrchs8ui3r" path="res://entities/player/player.tscn" id="1_ig7tw"]
 
 [node name="Main" type="Node" unique_id=2100084880]
 script = ExtResource("1_0xm2m")
 
-[node name="Player" parent="." unique_id=2146906437 instance=ExtResource("1_ig7tw")]
-position = Vector2(555, 274)
+[node name="MultiplayerSpawner" type="MultiplayerSpawner" parent="." unique_id=2116762027]
+spawn_path = NodePath("..")
