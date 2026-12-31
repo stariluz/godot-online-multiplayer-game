@@ -5,8 +5,9 @@ var player_scene: PackedScene = preload("uid://dggtrchs8ui3r")
 
 func _ready() -> void:
 	multiplayer_spawner.spawn_function = func(data: Dictionary) -> Node:
-		var player: Node = player_scene.instantiate()
+		var player: Player = player_scene.instantiate()
 		player.name = str(data.peer_id)
+		player.input_multiplayer_authority = data.peer_id
 		return player
 		
 	peer_ready.rpc_id(1)

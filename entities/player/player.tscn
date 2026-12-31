@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dggtrchs8ui3r"]
 
 [ext_resource type="Script" uid="uid://l266u6dbdlna" path="res://entities/player/player.gd" id="1_symyc"]
+[ext_resource type="PackedScene" uid="uid://b7saxuj3h0evj" path="res://components/player_input_synchronizer_component.tscn" id="2_abrql"]
 
 [sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_sfv1e"]
 size = Vector2(18, 32)
@@ -17,3 +18,5 @@ texture = SubResource("PlaceholderTexture2D_sfv1e")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=270705431]
 position = Vector2(0, 6)
 shape = SubResource("CircleShape2D_abrql")
+
+[node name="PlayerInputSynchronizerComponent" parent="." unique_id=862707181 instance=ExtResource("2_abrql")]
